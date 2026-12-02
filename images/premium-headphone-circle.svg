@@ -1,0 +1,8 @@
+<svg width="115" height="115" viewBox="0 0 115 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="kraftoraCircle" d="M 57.5, 57.5 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/>
+  </defs>
+  <text fill="#000000" font-family="'Bricolage Grotesque', Arial, sans-serif" font-size="11.2" font-weight="700" letter-spacing="2.2">
+    <textPath href="#kraftoraCircle" startOffset="0%">• KRAFTORA • STRING ART STUDIO </textPath>
+  </text>
+</svg>
